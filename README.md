@@ -7,7 +7,7 @@ Itineraries are based on saved estimates in `lahore_venues.txt` (6 venue cards a
 Web page -> FastAPI backend (`app.py`) -> Langflow flow (Chat Input, venue notes, Web Search, Prompt Template, Google Generative AI, Chat Output) -> result + sources shown on the page.
 
 ## Setup
-1. Start Langflow and import the flow from `flow/` (add your own Google API key and search settings inside Langflow; no keys are stored in this repo).
+1. Start Langflow and import the flow from `flow.json` (add your own Google API key and search settings inside Langflow; no keys are stored in this repo).
 2. In Langflow open Share -> API access to get the flow ID, and create a Langflow API key.
 3. Copy `.env.example` to `.env` and fill in the values.
 4. Install and run:
