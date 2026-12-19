@@ -1,51 +1,90 @@
-# Lahore Day Trip Planner – Reference Information
+# Lahore Day Trip Planner - Reference Information
+Note: All hours, fees and travel values are saved estimates. Items marked ESTIMATE are not officially confirmed. Always verify official hours and closure notices before visiting.
 
-## 1. Lahore Museum
-Category: Indoor Museum  
-Location: Mall Road, Lahore  
-Description: A historical museum featuring Gandhara sculptures, ancient coins, paintings and cultural artifacts.  
-Typical Visit Duration: 60–90 minutes  
-Opening Hours: Verify official timings before visiting.  
-Ticket Price: Verify current local visitor rates.
+## Lahore Museum
+ID: V1
+Indoor/Outdoor: indoor
+Location: Mall Road, Lahore
+Description: A historical museum featuring Gandhara sculptures, ancient coins, paintings and cultural artifacts.
+Hours (Sat): 09:00 - 16:00 (winter hours, source: official museum website)
+Hours (Mon): 09:00 - 16:00 except closed on the first Monday of every month (official website)
+Closure note: Closed every Friday and first Monday of each month; also closed on Eid days and 9th-10th Muharram.
+Fee (PKR per person): 100 ESTIMATE
+Visit duration (min): 60-90
 
-## 2. Lahore Fort (Shahi Qila)
-Category: Outdoor and Historical Heritage  
-Location: Fort Road, Lahore  
-Description: A UNESCO World Heritage Site featuring Mughal architecture, historic gates and Sheesh Mahal.  
-Typical Visit Duration: 60–90 minutes  
-Opening Hours: Verify official timings before visiting.  
-Ticket Price: Verify current local visitor rates.
+## Lahore Fort (Shahi Qila)
+ID: V2
+Indoor/Outdoor: outdoor
+Location: Fort Road, Lahore
+Description: A UNESCO World Heritage Site featuring Mughal architecture, historic gates and Sheesh Mahal.
+Hours (Sat): 09:00 - 17:00 ESTIMATE
+Hours (Mon): 09:00 - 17:00 ESTIMATE
+Closure note: Verify official notices.
+Fee (PKR per person): 100 ESTIMATE
+Visit duration (min): 60-90
 
-## 3. Badshahi Mosque
-Category: Religious and Historical Landmark  
-Location: Fort Road, Lahore  
-Description: A famous Mughal-era mosque known for its architecture and large courtyard.  
-Typical Visit Duration: 30–45 minutes  
-Opening Hours: Check visitor access and prayer-time restrictions.  
-Entry Fee: Verify current policy.
+## Badshahi Mosque
+ID: V3
+Indoor/Outdoor: outdoor
+Location: Fort Road, Lahore
+Description: A famous Mughal-era mosque known for its architecture and large courtyard.
+Hours (Sat): 09:00 - 17:00 ESTIMATE (visitor access may pause during prayer times)
+Hours (Mon): 09:00 - 17:00 ESTIMATE
+Closure note: Visitor access restricted during prayer times.
+Fee (PKR per person): 0 ESTIMATE
+Visit duration (min): 30-45
 
-## 4. Lahore Zoo
-Category: Outdoor Family Attraction  
-Location: Mall Road, Lahore  
-Description: A popular family attraction with animal enclosures and walking areas.  
-Typical Visit Duration: 60–90 minutes  
-Opening Hours: Verify official timings before visiting.  
-Ticket Price: Verify current rates.
+## Lahore Zoo
+ID: V4
+Indoor/Outdoor: outdoor
+Location: Mall Road, Lahore
+Description: A popular family attraction with animal enclosures and walking areas.
+Hours (Sat): 09:00 - 17:00 ESTIMATE
+Hours (Mon): closed ESTIMATE
+Closure note: Verify official notices.
+Fee (PKR per person): 100 ESTIMATE
+Visit duration (min): 60-90
 
-## 5. Shalimar Gardens
-Category: Outdoor Historical Garden  
-Location: GT Road, Lahore  
-Description: Historic Mughal gardens with terraces, fountains and landscaped areas.  
-Typical Visit Duration: 45–60 minutes  
-Opening Hours: Verify official timings before visiting.  
-Ticket Price: Verify current rates.
+## Shalimar Gardens
+ID: V5
+Indoor/Outdoor: outdoor
+Location: GT Road, Lahore
+Description: Historic Mughal gardens with terraces, fountains and landscaped areas.
+Hours (Sat): 09:00 - 17:00 ESTIMATE
+Hours (Mon): 09:00 - 17:00 ESTIMATE
+Closure note: Verify official notices.
+Fee (PKR per person): 100 ESTIMATE
+Visit duration (min): 45-60
 
-## 6. Minar-e-Pakistan
-Category: Outdoor Historical Landmark  
-Location: Greater Iqbal Park, Lahore  
-Description: A national monument surrounded by a large public park.  
-Typical Visit Duration: 30–45 minutes  
-Entry Fee: Verify current policy.
+## Minar-e-Pakistan
+ID: V6
+Indoor/Outdoor: outdoor
+Location: Greater Iqbal Park, Lahore
+Description: A national monument surrounded by a large public park.
+Hours (Sat): 09:00 - 17:00 ESTIMATE
+Hours (Mon): 09:00 - 17:00 ESTIMATE
+Closure note: Verify official notices.
+Fee (PKR per person): 50 ESTIMATE
+Visit duration (min): 30-45
+
+## Travel Table (saved estimates, per person, by rickshaw/ride-hailing)
+From -> To | Time (min) | Cost per person (PKR)
+V1 -> V2 | 20 | 250
+V1 -> V3 | 20 | 250
+V1 -> V4 | 10 | 150
+V1 -> V5 | 35 | 400
+V1 -> V6 | 20 | 250
+V2 -> V3 | 5 | 0
+V2 -> V4 | 20 | 250
+V2 -> V5 | 30 | 350
+V2 -> V6 | 10 | 100
+V3 -> V4 | 20 | 250
+V3 -> V5 | 30 | 350
+V3 -> V6 | 10 | 100
+V4 -> V5 | 35 | 400
+V4 -> V6 | 20 | 250
+V5 -> V6 | 30 | 350
+(Travel is symmetric: V2 -> V1 equals V1 -> V2.)
 
 ## Trip Planning Rules
 - Plan trips according to the user's available time.
@@ -55,4 +94,5 @@ Entry Fee: Verify current policy.
 - Check official opening hours and closure notices.
 - Do not present unverified ticket prices or timings as confirmed facts.
 - Show estimated travel costs separately.
+- Label the itinerary as based on saved estimates.
 - Provide source titles and links when reliable information is retrieved.
