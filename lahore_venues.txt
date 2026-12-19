@@ -1,0 +1,58 @@
+# Lahore Day Trip Planner – Reference Information
+
+## 1. Lahore Museum
+Category: Indoor Museum  
+Location: Mall Road, Lahore  
+Description: A historical museum featuring Gandhara sculptures, ancient coins, paintings and cultural artifacts.  
+Typical Visit Duration: 60–90 minutes  
+Opening Hours: Verify official timings before visiting.  
+Ticket Price: Verify current local visitor rates.
+
+## 2. Lahore Fort (Shahi Qila)
+Category: Outdoor and Historical Heritage  
+Location: Fort Road, Lahore  
+Description: A UNESCO World Heritage Site featuring Mughal architecture, historic gates and Sheesh Mahal.  
+Typical Visit Duration: 60–90 minutes  
+Opening Hours: Verify official timings before visiting.  
+Ticket Price: Verify current local visitor rates.
+
+## 3. Badshahi Mosque
+Category: Religious and Historical Landmark  
+Location: Fort Road, Lahore  
+Description: A famous Mughal-era mosque known for its architecture and large courtyard.  
+Typical Visit Duration: 30–45 minutes  
+Opening Hours: Check visitor access and prayer-time restrictions.  
+Entry Fee: Verify current policy.
+
+## 4. Lahore Zoo
+Category: Outdoor Family Attraction  
+Location: Mall Road, Lahore  
+Description: A popular family attraction with animal enclosures and walking areas.  
+Typical Visit Duration: 60–90 minutes  
+Opening Hours: Verify official timings before visiting.  
+Ticket Price: Verify current rates.
+
+## 5. Shalimar Gardens
+Category: Outdoor Historical Garden  
+Location: GT Road, Lahore  
+Description: Historic Mughal gardens with terraces, fountains and landscaped areas.  
+Typical Visit Duration: 45–60 minutes  
+Opening Hours: Verify official timings before visiting.  
+Ticket Price: Verify current rates.
+
+## 6. Minar-e-Pakistan
+Category: Outdoor Historical Landmark  
+Location: Greater Iqbal Park, Lahore  
+Description: A national monument surrounded by a large public park.  
+Typical Visit Duration: 30–45 minutes  
+Entry Fee: Verify current policy.
+
+## Trip Planning Rules
+- Plan trips according to the user's available time.
+- Keep the total estimated cost within the user's budget.
+- Include an indoor venue when requested.
+- Allow time for travel between venues.
+- Check official opening hours and closure notices.
+- Do not present unverified ticket prices or timings as confirmed facts.
+- Show estimated travel costs separately.
+- Provide source titles and links when reliable information is retrieved.

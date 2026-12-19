@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Lahore Day-Trip Planner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6f9;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+        h1 { color: #174c3c; text-align: center; }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #174c3c;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        #result {
+            margin-top: 20px;
+            white-space: pre-wrap;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>AI Lahore Day-Trip Planner</h1>
+    <p>Plan an affordable day trip around Lahore.</p>
+
+    <label>Trip Details</label>
+    <textarea id="request" rows="5">Plan a Lahore day trip for Saturday from 10 AM to 2 PM with a budget of PKR 2000 per person. Include one indoor place.</textarea>
+
+    <button onclick="planTrip()">Generate My Trip</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+async function planTrip() {
+    const result = document.getElementById("result");
+    result.innerText = "Planning your Lahore trip...";
+
+    try {
+        const response = await fetch("http://127.0.0.1:8000/plan", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                user_input: document.getElementById("request").value
+            })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Request failed");
+        }
+
+        result.innerText = data.result;
+    } catch (error) {
+        result.innerText = "Error: " + error.message;
+    }
+}
+</script>
+</div>
+</body>
+</html>
